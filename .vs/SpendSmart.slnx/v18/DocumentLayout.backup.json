@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|c:\\users\\vitor\\documents\\10 semestre fracx\\cursos\\curso mvc\\spendsmart\\views\\home\\expenses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|solutionrelative:views\\home\\expenses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|c:\\users\\vitor\\documents\\10 semestre fracx\\cursos\\curso mvc\\spendsmart\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|c:\\users\\vitor\\documents\\10 semestre fracx\\cursos\\curso mvc\\spendsmart\\views\\home\\createeditexpense.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|solutionrelative:views\\home\\createeditexpense.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|c:\\users\\vitor\\documents\\10 semestre fracx\\cursos\\curso mvc\\spendsmart\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|solutionrelative:models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|c:\\users\\vitor\\documents\\10 semestre fracx\\cursos\\curso mvc\\spendsmart\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|c:\\users\\vitor\\documents\\10 semestre fracx\\cursos\\curso mvc\\spendsmart\\data\\spendsmartdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|solutionrelative:data\\spendsmartdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|c:\\users\\vitor\\documents\\10 semestre fracx\\cursos\\curso mvc\\spendsmart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31E0CCC0-D4F9-B08E-F4B3-8F8A32B70BC2}|SpendSmart.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 241,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SpendSmartDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Data\\SpendSmartDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\SpendSmartDbContext.cs",
+              "ToolTip": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Data\\SpendSmartDbContext.cs",
+              "RelativeToolTip": "Data\\SpendSmartDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:50:48.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:44:46.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateEditExpense.cshtml",
+              "DocumentMoniker": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Views\\Home\\CreateEditExpense.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\CreateEditExpense.cshtml",
+              "ToolTip": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Views\\Home\\CreateEditExpense.cshtml",
+              "RelativeToolTip": "Views\\Home\\CreateEditExpense.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T05:13:28.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T05:05:45.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Expenses.cshtml",
+              "DocumentMoniker": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Views\\Home\\Expenses.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Expenses.cshtml",
+              "ToolTip": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Views\\Home\\Expenses.cshtml",
+              "RelativeToolTip": "Views\\Home\\Expenses.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T05:03:47.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Models\\Expense.cs",
+              "RelativeDocumentMoniker": "Models\\Expense.cs",
+              "ToolTip": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Models\\Expense.cs",
+              "RelativeToolTip": "Models\\Expense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T04:58:54.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\vitor\\Documents\\10 Semestre FracX\\Cursos\\Curso MVC\\SpendSmart\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-21T04:57:42.875Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
